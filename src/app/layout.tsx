@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 import { getBaseUrl, SITE_DESCRIPTION, SITE_NAME } from "@/lib/seo/metadata";
 import { ADSENSE_CLIENT_ID } from "@/lib/consent";
 import GoogleServices from "@/components/consent/GoogleServices";
@@ -37,11 +35,9 @@ export default function RootLayout({
         className="font-sans antialiased min-h-screen flex flex-col bg-background text-foreground"
       >
         <div className="site-backdrop pointer-events-none fixed inset-0 z-[-1]" />
-        <Header />
         <main className="flex-grow pt-20 pb-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full">
           {children}
         </main>
-        <Footer />
 
         {/* Google services only load after the user accepts the consent banner */}
         <GoogleServices />
