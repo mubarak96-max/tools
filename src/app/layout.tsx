@@ -3,7 +3,6 @@ import "./globals.css";
 import { getBaseUrl, SITE_DESCRIPTION, SITE_NAME } from "@/lib/seo/metadata";
 import { ADSENSE_CLIENT_ID } from "@/lib/consent";
 import GoogleServices from "@/components/consent/GoogleServices";
-import CookieConsentBanner from "@/components/consent/CookieConsentBanner";
 
 export const metadata: Metadata = {
   metadataBase: getBaseUrl(),
@@ -39,9 +38,8 @@ export default function RootLayout({
           {children}
         </main>
 
-        {/* Google services only load after the user accepts the consent banner */}
+        {/* Ads and analytics scripts */}
         <GoogleServices />
-        <CookieConsentBanner />
       </body>
     </html>
   );

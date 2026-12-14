@@ -1,54 +1,8 @@
-"use client";
-
 import Script from "next/script";
-import { useSyncExternalStore } from "react";
 
-import {
-  ADSENSE_CLIENT_ID,
-  CONSENT_CHANGE_EVENT,
-  CONSENT_STORAGE_KEY,
-} from "@/lib/consent";
-
-function readConsentChoice() {
-  if (typeof window === "undefined") {
-    return null;
-  }
-
-  const value = window.localStorage.getItem(CONSENT_STORAGE_KEY);
-  return value === "accepted" || value === "declined" ? value : null;
-}
-
-function subscribeToConsentStore(onStoreChange: () => void) {
-  function handleConsentChange() {
-    onStoreChange();
-  }
-
-  function handleStorageChange(event: StorageEvent) {
-    if (event.key === CONSENT_STORAGE_KEY) {
-      onStoreChange();
-    }
-  }
-
-  window.addEventListener(CONSENT_CHANGE_EVENT, handleConsentChange);
-  window.addEventListener("storage", handleStorageChange);
-
-  return () => {
-    window.removeEventListener(CONSENT_CHANGE_EVENT, handleConsentChange);
-    window.removeEventListener("storage", handleStorageChange);
-  };
-}
+import { ADSENSE_CLIENT_ID } from "@/lib/consent";
 
 export default function GoogleServices() {
-  const consentChoice = useSyncExternalStore(
-    subscribeToConsentStore,
-    readConsentChoice,
-    () => "uninitialized" as const,
-  );
-
-  if (consentChoice !== "accepted") {
-    return null;
-  }
-
   return (
     <>
       <Script

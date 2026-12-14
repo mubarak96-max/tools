@@ -27,7 +27,7 @@ type UseCaseHubData = {
 
 export const SITE_NAME = "FindBest Tools";
 export const SITE_DESCRIPTION =
-  "Use practical browser-based utility tools for text cleanup, OCR, finance calculations, and lightweight AI workflows.";
+  "A directory of AI tools, micro-SaaS ideas, micro-SaaS examples, SaaS products and startups for founders, makers and teams.";
 
 export function getBaseUrl() {
   return new URL(process.env.NEXT_PUBLIC_BASE_URL || "https://findbest.tools");
