@@ -3,6 +3,8 @@ import "./globals.css";
 import { getBaseUrl, SITE_DESCRIPTION, SITE_NAME } from "@/lib/seo/metadata";
 import { ADSENSE_CLIENT_ID } from "@/lib/consent";
 import GoogleServices from "@/components/consent/GoogleServices";
+import SiteFooter from "@/components/layout/SiteFooter";
+import SiteHeader from "@/components/layout/SiteHeader";
 
 export const metadata: Metadata = {
   metadataBase: getBaseUrl(),
@@ -34,9 +36,11 @@ export default function RootLayout({
         className="font-sans antialiased min-h-screen flex flex-col bg-background text-foreground"
       >
         <div className="site-backdrop pointer-events-none fixed inset-0 z-[-1]" />
-        <main className="flex-grow pt-20 pb-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full">
+        <SiteHeader />
+        <main className="flex-grow pt-12 pb-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full">
           {children}
         </main>
+        <SiteFooter />
 
         {/* Ads and analytics scripts */}
         <GoogleServices />
