@@ -15,6 +15,323 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "best-platforms-to-list-saas-product",
+    title: "10 Best Platforms to List Your SaaS Product in 2026",
+    description:
+      "Product Hunt, Startup Fame, Startup Rollcall and 7 more places to list a SaaS product or startup, with what each one is best for and how to submit.",
+    publishedAt: "2026-12-15",
+    blocks: [
+      {
+        type: "paragraph",
+        content: [
+          "The best ",
+          { strong: "platforms to list a SaaS product" },
+          " are ",
+          { text: "Product Hunt", href: "https://www.producthunt.com/" },
+          ", Startup Fame and ",
+          { text: "Startup Rollcall", href: "https://startuprollcall.com/" },
+          ". Each one puts your product in front of people looking for new tools. Each one also gives you a page that links to your website.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "A launch post drops off the front page within a day. A ",
+          { strong: "directory listing" },
+          " stays up and brings in buyers who search for a tool months later. You need both.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Below are 10 platforms in order. For each one you get who it suits, how visitors find you and where to submit. The last two sections cover which to do first and the material to prepare once for all ten.",
+        ],
+      },
+      { type: "heading", text: "1. Product Hunt" },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Best for:" },
+          " a launch day in front of early adopters, makers and investors.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Product Hunt ranks new products on a daily leaderboard. Your launch day decides most of the result, so pick the date in advance. Prepare the tagline, gallery and first comment before the day starts, then reply to every question. The product page stays up after the day ends and keeps collecting reviews.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Submit at ",
+          { text: "producthunt.com/posts/new", href: "https://www.producthunt.com/posts/new" },
+          ".",
+        ],
+      },
+      { type: "heading", text: "2. Startup Fame" },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Best for:" },
+          " a standing listing next to other new startups.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Startup Fame is a startup directory. Each product gets its own page with a description and a link to its website. Founders use it to add one more page that names their product and points to it. Check its submit page for the current free and paid options before you plan your dates.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Submit at ",
+          { text: "startupfa.me", href: "https://startupfa.me/" },
+          ".",
+        ],
+      },
+      { type: "heading", text: "3. Startup Rollcall" },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Best for:" },
+          " a free, permanent product page that buyers find through categories and filters.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Every product on Startup Rollcall gets a permanent page and a followed backlink to its website. The free plan goes live within 15 days, and you choose the launch date from 15 days out. Instant launch costs $15 and goes live the day you submit. Launch plus review costs $49: the team tests your product, writes a review and adds a second followed link.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Visitors reach your page from the latest launches on the home page, from ",
+          { text: "79 categories", href: "https://startuprollcall.com/categories" },
+          " and from the ",
+          { text: "Explore page", href: "https://startuprollcall.com/explore" },
+          ". The form asks for a description of at least 300 characters. It also asks who the product is for, the problem it solves and what makes it different, each in at least 40 characters. Write those three answers well and the page explains your product to a buyer who has never heard of it.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Submit at ",
+          { text: "startuprollcall.com/submit", href: "https://startuprollcall.com/submit" },
+          ". If you use Claude Code or Codex, you can also submit through its MCP server at startuprollcall.com/mcp.",
+        ],
+      },
+      { type: "heading", text: "4. BetaList" },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Best for:" },
+          " pre-launch and early-stage startups that want a waitlist.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "BetaList shows early-stage startups to people who sign up to try new products before release. List here before your public launch. The people who join your waitlist become your first testers and your first Product Hunt supporters.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Submit at ",
+          { text: "betalist.com/submit", href: "https://betalist.com/submit" },
+          ".",
+        ],
+      },
+      { type: "heading", text: "5. Hacker News (Show HN)" },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Best for:" },
+          " developer tools and technical products.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "A Show HN post starts its title with \"Show HN:\" and links to something readers can try. The readers are developers and technical founders, and they ask direct questions. Write plainly: what you built, why and how it works. Stay in the thread and answer every comment.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Submit at ",
+          { text: "news.ycombinator.com/submit", href: "https://news.ycombinator.com/submit" },
+          ".",
+        ],
+      },
+      { type: "heading", text: "6. G2" },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Best for:" },
+          " B2B SaaS products with paying customers who can leave reviews.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "G2 is a software review site that buyers use to compare tools before they buy. The vendor profile is free. A profile with no reviews does little, so create it once you have customers, then ask your happiest ones to review you.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Create a profile at ",
+          { text: "sell.g2.com/create-a-profile", href: "https://sell.g2.com/create-a-profile" },
+          ".",
+        ],
+      },
+      { type: "heading", text: "7. Capterra" },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Best for:" },
+          " software sold to small and mid-sized businesses.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Capterra belongs to Gartner Digital Markets, along with GetApp and Software Advice. One application lists your product on all three sites. Buyers filter by category, features and price, so fill in every field the form offers.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Apply at ",
+          {
+            text: "Gartner Digital Markets",
+            href: "https://www.gartner.com/en/digital-markets/Role-Selection",
+          },
+          ".",
+        ],
+      },
+      { type: "heading", text: "8. AlternativeTo" },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Best for:" },
+          " products that replace a well-known tool.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "People open AlternativeTo when they want to leave a tool they already use. List your product as an alternative to the tools you replace, and it appears on their pages. The listing is free, and a moderator reviews it in 1-5 days.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Submit at ",
+          { text: "alternativeto.net/manage-item", href: "https://alternativeto.net/manage-item/" },
+          ".",
+        ],
+      },
+      { type: "heading", text: "9. SaaSHub" },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Best for:" },
+          " SaaS products in a category with established competitors.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "SaaSHub gives each product a page, an alternatives list and comparison pages against similar tools. The free listing takes 2-4 weeks. A paid option speeds it up. Submit early so the wait ends before your main launch.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Submit at ",
+          { text: "saashub.com/submit", href: "https://www.saashub.com/submit" },
+          ".",
+        ],
+      },
+      { type: "heading", text: "10. Indie Hackers" },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Best for:" },
+          " bootstrapped founders who want feedback and early users.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Indie Hackers is a community of founders who build in public. A post that shares real numbers, such as signups, revenue or a pricing test, gets more replies than an announcement. Ask for feedback on one specific thing, such as your pricing page, and you get answers you can act on.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Join at ",
+          { text: "indiehackers.com", href: "https://www.indiehackers.com/" },
+          ".",
+        ],
+      },
+      { type: "heading", text: "Which platform should you list on first?" },
+      {
+        type: "paragraph",
+        content: [
+          "Submit to the platforms with a waiting period first. Then plan your launch days, and add review sites once you have customers.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Week one: submit to Startup Rollcall, SaaSHub, AlternativeTo, Startup Fame and BetaList. The free Startup Rollcall and SaaSHub listings take 15 days and 2-4 weeks, so they go live around your main launch. Weeks three to four: launch on Product Hunt and post a Show HN on a different day, so you can answer both audiences. After your first customers: create G2 and Capterra profiles and ask for reviews. Post on Indie Hackers whenever you have numbers or a lesson to share.",
+        ],
+      },
+      { type: "heading", text: "What to prepare before you submit" },
+      {
+        type: "paragraph",
+        content: [
+          "Every platform asks for the same material in different lengths. Write it once in one document and copy from it:",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Copy:" },
+          " a tagline under 60 characters, a description under 160 characters and a longer description of at least 300 characters. Add one sentence each on who the product is for, the problem it solves and what makes it different.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Images:" },
+          " a 512x512 PNG logo, a 1200x630 social image and three 1280x800 screenshots. Put the screenshot that shows your main feature first.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Details:" },
+          " pricing, the platforms the product runs on, two or three categories, the tools you replace and a role email such as press@yourdomain.com. A role email keeps your personal address off the sites that copy directory data.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Keep a simple log of each platform, the date you submitted and the live URL. It shows you which listings are still waiting and which ones send traffic. To start with a free listing that stays up for good, ",
+          { text: "submit your product to Startup Rollcall", href: "https://startuprollcall.com/submit" },
+          " today.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "startup-rollcall-product-launch-platforms",
     title: "Why Startup Rollcall belongs on every founder's list of product launch platforms",
     description:
@@ -60,7 +377,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "paragraph",
         content: [
-          "Startup Rollcall allows up to five screenshots. A calendar full of band names only shows that the app has a calendar. A calendar that shows the buffer between two bookings shows why someone should switch.",
+          "Startup Rollcall asks for a few images with each listing. A calendar full of band names only shows that the app has a calendar. A calendar that shows the buffer between two bookings shows why someone should switch.",
         ],
       },
       {
