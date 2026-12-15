@@ -15,6 +15,489 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "validate-startup-idea-before-code",
+    title: "How to Validate a Startup Idea Before You Write Code",
+    description:
+      "Validate a startup idea by selling the result by hand to five people who have the problem. Five steps, the questions to ask and when to stop.",
+    publishedAt: "2026-12-15",
+    blocks: [
+      {
+        type: "paragraph",
+        content: [
+          "To ",
+          { strong: "validate a startup idea" },
+          " before you write code, sell the result by hand. Find five people who have the problem. Offer to solve it for a fee, then deliver it yourself with spreadsheets, email and tools that already exist. If they pay and come back, build the software.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Interviews and signups tell you people are interested. ",
+          { strong: "Payment and repeat orders" },
+          " tell you they need it. This guide covers what counts as validation, the five steps and how long the process takes.",
+        ],
+      },
+      { type: "heading", text: "What counts as validation?" },
+      {
+        type: "paragraph",
+        content: [
+          "An idea is validated when a person with the problem gives you something that costs them: money, their real files or their time, and then asks for more. Anything less is a weak signal.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Weak signals:" },
+          " compliments, \"I'd use that\", likes on a post and waitlist signups. They cost the person nothing.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Strong signals:" },
+          " a payment, a pre-order, a customer who sends you their real data, and a customer who asks when the next one is ready.",
+        ],
+      },
+      { type: "heading", text: "Step 1: Write the problem in one sentence" },
+      {
+        type: "paragraph",
+        content: [
+          "Use this format: [customer] loses [time or money] when [moment]. The moment matters most, because it tells you when to ask about the problem and what to offer.",
+        ],
+      },
+      {
+        type: "quote",
+        text: "\"A contractor loses half a day when a homeowner changes the window sizes after the first quote.\"",
+      },
+      {
+        type: "paragraph",
+        content: [
+          "If you can't name the customer or the moment, you have a topic, not a problem. Go back to the work people do and look for the step they repeat.",
+        ],
+      },
+      { type: "heading", text: "Step 2: Find five people who have the problem" },
+      {
+        type: "paragraph",
+        content: [
+          "Start with people you can reach this week: former colleagues, friends in the trade and local businesses. Search LinkedIn for the job title in your sentence. Join the forums and groups where that job talks shop.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Check which tools these people already use. ",
+          { text: "Startup Rollcall's categories", href: "https://startuprollcall.com/categories" },
+          " show products for warehouses, contractors and other trades. Each listing tells you who it is for, which points you to the customers and to the gaps between tools.",
+        ],
+      },
+      { type: "heading", text: "Step 3: Ask about the last time it happened" },
+      {
+        type: "paragraph",
+        content: [
+          "Ask about past events, not future plans. People can describe what they did last Tuesday. They can't predict what they would buy.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Ask these five questions: Walk me through the last time this happened. What did you do next? How long did it take? What did it cost you? What have you tried to fix it?",
+        ],
+      },
+      {
+        type: "quote",
+        text: "Ask \"Show me the last quote you had to redo\", not \"Would you use a tool that redoes quotes?\" The first gets you a file. The second gets you a polite yes.",
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Write down the exact words they use. If three of five people describe the same step without your prompting, you have found the problem.",
+        ],
+      },
+      { type: "heading", text: "Step 4: Sell a manual version" },
+      {
+        type: "paragraph",
+        content: [
+          "At the end of each conversation, offer to solve the next case yourself. Name three things: the result, the delivery time and a fixed fee. For example: \"Send me the old and new window schedule. Within one working day, I'll send a change summary for your customer. The fee is fixed per job.\"",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Deliver it with whatever works: a spreadsheet, a shared folder, email. Time each step. That log becomes the plan for your first version, because the slowest step is the one to automate first.",
+        ],
+      },
+      { type: "heading", text: "Step 5: Decide with a number you set in advance" },
+      {
+        type: "paragraph",
+        content: [
+          "Before the first conversation, write down what result means \"build it\". For example: three of five people pay for the manual version, and two order again within a month. Set the number first, so a few kind replies don't change your mind later.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Then read the result. If you hit the number, build. If people paid once but did not return, the problem is rare or your offer is wrong, so change one of them and test again. If nobody paid, the problem is not worth their money. Pick a new sentence and start at step 1.",
+        ],
+      },
+      { type: "heading", text: "How long does validation take?" },
+      {
+        type: "paragraph",
+        content: [
+          "Plan for two to four weeks. That is enough time for five conversations, a few paid jobs and one chance for a repeat order. If you can't book five conversations in two weeks, that tells you something too: you can't reach these customers, and selling software to them later will be harder.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "For a way to pick the problem in the first place, read ",
+          { text: "how to find startup ideas", href: "/blogs/find-startup-ideas-startup-rollcall" },
+          " and the ",
+          {
+            text: "Founder Playbook's chapter on finding an idea",
+            href: "https://startuprollcall.com/playbook#find-a-startup-idea",
+          },
+          ".",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "what-to-build-in-mvp",
+    title: "What to Build in Your MVP and What to Leave Out",
+    description:
+      "An MVP does one job for one type of customer from start to finish. What to build, what to leave out and three questions to decide each feature.",
+    publishedAt: "2026-12-15",
+    blocks: [
+      {
+        type: "paragraph",
+        content: [
+          "Your ",
+          { strong: "MVP" },
+          " should do one job for one type of customer from start to finish, and nothing else. Build the step customers pay for. Leave out everything you can do by hand, buy from another tool or add after your first ten customers.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Most first versions take too long because they include features for customers who don't exist yet. This guide shows what an MVP is, what to build, what to leave out and how to know it is ready to ship. It uses one example from start to finish.",
+        ],
+      },
+      { type: "heading", text: "What is an MVP?" },
+      {
+        type: "paragraph",
+        content: [
+          "An MVP (minimum viable product) is the smallest version of your product that a customer will use and pay for to get one result. A demo shows the result. A prototype tests a design. An MVP delivers the result to a real customer.",
+        ],
+      },
+      { type: "heading", text: "Start from the manual version" },
+      {
+        type: "paragraph",
+        content: [
+          "If you ",
+          { text: "validated the idea by hand", href: "/blogs/validate-startup-idea-before-code" },
+          ", you already have the plan. List each step you did for paying customers and how long it took. Build the step that took the longest or went wrong most often. Keep doing the rest by hand.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Take a tool that writes change summaries for contractors. When a homeowner changes a window size, the contractor needs a summary of what changed and the new price. Done by hand, the job had four steps: collect the old and new window schedules, compare them row by row, write the summary and send it with an invoice.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Comparing the rows took most of the time and caused most of the mistakes. That is the MVP: upload two spreadsheets, flag the rows where size or quantity changed, and export a summary. Collecting files and sending invoices stay manual.",
+        ],
+      },
+      { type: "heading", text: "What to build" },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "The core job, start to finish." },
+          " A customer must get the result without you on a call. In the example, that means upload, compare and export all work.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "The input customers already have." },
+          " Accept the file format they use today, even if it is messy. If contractors send Excel files, read Excel files. Don't ask them to retype data into your form.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "The output they hand to someone else." },
+          " The summary goes to a homeowner, so it must be clear enough to send without editing. This is the part the customer judges you on.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "A way to reach you." },
+          " Put your email on every screen. Early customers find the bugs, and you want those reports.",
+        ],
+      },
+      { type: "heading", text: "What to leave out" },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Team accounts and roles." },
+          " One login per customer is enough. Add teams when a customer asks to invite a colleague.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Integrations." },
+          " Each one adds an API to maintain. Use file uploads until several customers ask for the same connection.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Settings." },
+          " Pick sensible defaults and change them for each customer by hand. A settings page answers questions nobody has asked yet.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Admin dashboards." },
+          " Read your database directly. You have ten customers, not ten thousand.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Automated billing." },
+          " Send a payment link or an invoice. Build subscriptions when invoicing by hand takes you more than an hour a month.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "A mobile app and onboarding tours." },
+          " Make the web app work on a phone screen. Walk your first customers through it yourself, and you learn where they get stuck.",
+        ],
+      },
+      { type: "heading", text: "Which features does your MVP need?" },
+      {
+        type: "paragraph",
+        content: [
+          "Ask three questions about each feature. Keep it only if the answer to the first is yes, or the answers to the second and third are no and yes.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "1. Does the customer fail the job without it?" },
+          " If the export breaks, the contractor can't send the summary. Build it.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "2. Can I do it by hand for the first ten customers?" },
+          " Adding a company logo to the summary takes you two minutes per customer. Do it by hand.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "3. Did a paying customer ask for it twice?" },
+          " One request is an idea. Two requests from people who pay is a feature.",
+        ],
+      },
+      { type: "heading", text: "How do you know the MVP is ready?" },
+      {
+        type: "paragraph",
+        content: [
+          "It is ready when one customer completes the job on their own, gets a result they use, and pays. Ship it then, even if the design is plain. Write down the next three requests you hear. That list, not your own plans, decides version two.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "For the steps before and after the first version, see the ",
+          { text: "Founder Playbook", href: "https://startuprollcall.com/playbook" },
+          ".",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "choose-software-small-business",
+    title: "How to Choose Software for a Small Business",
+    description:
+      "Choose software for a small business by naming one task, testing two or three tools on real data and counting the cost of switching before price.",
+    publishedAt: "2026-12-15",
+    blocks: [
+      {
+        type: "paragraph",
+        content: [
+          "To ",
+          { strong: "choose software for a small business" },
+          ", start with one task that costs you time today. Test two or three tools on your own real data. Count the cost of switching before you compare prices.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Most bad software choices happen because someone watched a demo with clean sample data. Your data is not clean. This guide covers six steps, the questions to ask each vendor and the ",
+          { strong: "warning signs" },
+          " to watch for in a free trial.",
+        ],
+      },
+      { type: "heading", text: "Step 1: Name the task and the person who does it" },
+      {
+        type: "paragraph",
+        content: [
+          "Write one sentence: \"[Person] spends [time] on [task] every [week or month].\" For example: \"Our warehouse lead spends six hours a month counting stock with a clipboard.\"",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "The person in that sentence tests the tools and makes the final call. They know the edge cases. The owner who signs the invoice often does not.",
+        ],
+      },
+      { type: "heading", text: "Step 2: Write five must-haves or fewer" },
+      {
+        type: "paragraph",
+        content: [
+          "A long list of requirements makes every tool look the same. Keep five or fewer, and make each one something you can check in a trial:",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Your data:" },
+          " it imports the files you have today. ",
+          { strong: "Your devices:" },
+          " it works on the phones or computers your staff already use. ",
+          { strong: "Your exit:" },
+          " it exports all your data in a standard format. ",
+          { strong: "Your size:" },
+          " the price fits your current team and a team twice its size. ",
+          { strong: "Your hours:" },
+          " support answers during your working day.",
+        ],
+      },
+      { type: "heading", text: "Step 3: Find two or three candidates" },
+      {
+        type: "paragraph",
+        content: [
+          "Ask two or three businesses in your trade what they use and what annoys them about it. Search for \"[task] software for [your industry]\". Browse ",
+          { text: "Startup Rollcall's categories", href: "https://startuprollcall.com/categories" },
+          " for newer tools built for one trade. They often fit a narrow task better than a general tool does.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Stop at three. More than three turns the test into a research project, and the person doing the task has a day job.",
+        ],
+      },
+      { type: "heading", text: "Step 4: Test each tool on real data and edge cases" },
+      {
+        type: "paragraph",
+        content: [
+          "Use one real week of your own work, not the sample data. Then test the cases that go wrong today. For a stock count tool, that means a missing box, the same item on two shelves and a barcode scanned twice.",
+        ],
+      },
+      {
+        type: "quote",
+        text: "A tool that handles your worst Tuesday is worth more than one that looks good on a demo.",
+      },
+      {
+        type: "paragraph",
+        content: [
+          "Have the person from step 1 run every test. Ask them one question at the end: would you use this every day? A no ends the test, whatever the price.",
+        ],
+      },
+      { type: "heading", text: "What does switching software cost?" },
+      {
+        type: "paragraph",
+        content: [
+          "The monthly price is the smallest part of the cost. Add up five other items before you compare tools:",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "Moving your data:" },
+          " hours to clean and import old records. ",
+          { strong: "Training:" },
+          " hours per person, multiplied by the number of people. ",
+          { strong: "Running two systems:" },
+          " the weeks when staff keep the old tool as a backup. ",
+          { strong: "Price at your real size:" },
+          " the monthly fee for every user who needs a login, not the starting tier. ",
+          { strong: "Price after year one:" },
+          " some tools discount the first year, so ask what you pay in year two.",
+        ],
+      },
+      { type: "heading", text: "Step 5: Ask the vendor five questions" },
+      {
+        type: "paragraph",
+        content: [
+          "Send these by email and keep the answers in writing:",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "1. Can I export all my data, and in what format? 2. What happens to my data if I cancel? 3. What will I pay with twice as many users? 4. Who answers support, and how fast? 5. Which features in the demo are available today, and which are planned?",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "How fast and how clearly they reply tells you what support will be like after you pay.",
+        ],
+      },
+      { type: "heading", text: "Step 6: Watch for warning signs in the free trial" },
+      {
+        type: "paragraph",
+        content: [
+          "Drop a tool, or ask more questions, if you see any of these:",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          { strong: "No export." },
+          " If you can't get your data out, leaving later costs you everything you entered. ",
+          { strong: "Hard to cancel." },
+          " A trial that needs a card and has no cancel button shows how the vendor treats paying customers. ",
+          { strong: "Demo-only features." },
+          " The feature you need appears in the sales call but not in your trial account. ",
+          { strong: "Hidden pricing." },
+          " \"Contact us for pricing\" for a five-person team usually means a long sales process. ",
+          { strong: "Slow trial support." },
+          " If nobody replies while they are trying to win you, expect less after you pay.",
+        ],
+      },
+      { type: "heading", text: "Should you choose a new startup or an established tool?" },
+      {
+        type: "paragraph",
+        content: [
+          "Choose a new startup when it does your specific task better and passes the export test. Choose an established tool when the task is common, such as payroll or accounting, and a mistake is expensive.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          "A young company often answers support email from the founder and builds what you ask for. The risk is that it shuts down. Data export covers that risk: if you can take your data with you, a shutdown costs you a move, not your records. To see what new tools exist for your task, browse ",
+          { text: "Startup Rollcall's new startups", href: "https://startuprollcall.com/new-startups" },
+          ".",
+        ],
+      },
+    ],
+  },
+  {
     slug: "best-platforms-to-list-saas-product",
     title: "10 Best Platforms to List Your SaaS Product in 2026",
     description:
